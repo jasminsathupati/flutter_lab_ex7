@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "275321665749",
+    "project_id": "bankaccountflutter",
+    "storage_bucket": "bankaccountflutter.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:275321665749:android:8c0fd5060df5b385694a5c",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_7"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAwTCEy5GKzfX0j5n9uzcQiw2ADgCDnooU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
